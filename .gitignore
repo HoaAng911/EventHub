@@ -39,3 +39,21 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+
+# Local verification and build artifacts
+.expo-check*/
+.expo-auth-verify/
+dist-auth-check/
+*.log
+
+# Figma extraction artifacts (not used in runtime)
+figma-*.json
+
+# Garbage files
+fs.existsSync*
+
+# Figma design source (57 MB) — xem bản trên Figma thay vì lưu trong repo
+*.fig
+
+# File rác rỗng
+({id

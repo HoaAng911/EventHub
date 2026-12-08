@@ -1,0 +1,106 @@
+
+export const upcomingEvents = [
+  {
+    id: '1',
+    title: 'International Band Mu...',
+    fullTitle: 'International Band Music Concert',
+    date: '10',
+    month: 'JUNE',
+    going: 20,
+    location: '36 Guild Street London, UK',
+    venue: 'Gala Convention Center',
+    dateTime: '14 December, 2021',
+    timeRange: 'Tuesday, 4:00PM - 9:00PM',
+    organizer: 'Ashfak Sayem',
+    organizerRole: 'Organiser',
+    price: 120,
+    description:
+      'Enjoy your favorite dishe and a lovely your friends and family and have a great time. Food from local food trucks will be available.',
+    category: 'music',
+    image: require('../../assets/images/Group33318.png'),
+    imageColor: '#FFB5A7',
+  },
+  {
+    id: '2',
+    title: 'Jo Malone Live',
+    fullTitle: 'Jo Malone Live Performance',
+    date: '10',
+    month: 'JUNE',
+    going: 15,
+    location: 'Radius Gallery, London',
+    venue: 'Radius Gallery',
+    dateTime: '20 December, 2021',
+    timeRange: 'Wednesday, 6:00PM - 10:00PM',
+    organizer: 'Sarah Johnson',
+    organizerRole: 'Organiser',
+    price: 85,
+    description:
+      'An intimate evening with Jo Malone featuring live acoustic performances and storytelling.',
+    category: 'music',
+    image: require('../../assets/images/demo-event-image.png'),
+    imageColor: '#A8DADC',
+  },
+  {
+    id: '3',
+    title: 'London Food Festival',
+    fullTitle: 'London Food Festival 2021',
+    date: '15',
+    month: 'JUNE',
+    going: 45,
+    location: 'Hyde Park, London',
+    venue: 'Hyde Park Main Stage',
+    dateTime: '15 April, 2021',
+    timeRange: 'Saturday, 10:00AM - 8:00PM',
+    organizer: 'Mike Chen',
+    organizerRole: 'Organiser',
+    price: 35,
+    description:
+      "Taste the best cuisines from around the world at London's biggest food festival.",
+    category: 'food',
+    image: require('../../assets/images/demo-event-image.png'),
+    imageColor: '#F4A261',
+  },
+];
+
+export const nearbyEvents = [
+  {
+    id: '4',
+    title: 'Street Art Walk',
+    date: '12',
+    month: 'JUNE',
+    going: 8,
+    location: 'Shoreditch, London',
+    category: 'arts',
+    image: require('../../assets/images/demo-event-image.png'),
+    imageColor: '#E76F51',
+  },
+  {
+    id: '5',
+    title: 'Tech Meetup NYC',
+    date: '18',
+    month: 'JUNE',
+    going: 30,
+    location: 'Brooklyn, New York',
+    category: 'tech',
+    image: require('../../assets/images/demo-event-image.png'),
+    imageColor: '#264653',
+  },
+];
+
+export const categories = [
+  { id: 'sports', label: 'Sports', color: '#EE544A', icon: 'sports' },
+  { id: 'music', label: 'Music', color: '#F59762', icon: 'music' },
+  { id: 'food', label: 'Food', color: '#29D697', icon: 'food' },
+  { id: 'art', label: 'Art', color: '#46CDFB', icon: 'explore' },
+];
+
+export const menuItems = [
+  { id: 'profile', label: 'My Profile', icon: 'profile' },
+  { id: 'message', label: 'Message', icon: 'message' },
+  { id: 'calendar', label: 'Calender', icon: 'calendar' },
+  { id: 'bookmark', label: 'Bookmark', icon: 'bookmark' },
+  { id: 'contact', label: 'Contact Us', icon: 'contact' },
+  { id: 'settings', label: 'Settings', icon: 'settings' },
+  { id: 'help', label: 'Helps & FAQs', icon: 'help' },
+  { id: 'signout', label: 'Sign Out', icon: 'signout' },
+];
